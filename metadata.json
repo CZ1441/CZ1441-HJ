@@ -1,0 +1,6 @@
+{
+  "name": "GoldDesk AI",
+  "description": "国际现货黄金（XAU/USD）AI 实时量化看盘与突发消息监控终端",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
