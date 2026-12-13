@@ -1,0 +1,17 @@
+
+steps:
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: 'gcloud'
+    args:
+      - 'run'
+      - 'deploy'
+      - 'gold-desk-ai-preview'
+      - '--source=.'
+      - '--region=asia-east1'
+      - '--project=$PROJECT_ID'
+      - '--quiet'
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+timeout: '1200s'
